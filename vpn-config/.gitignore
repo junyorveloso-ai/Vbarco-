@@ -1,0 +1,12 @@
+# Chaves privadas - NUNCA versionar
+*_privatekey
+*.key
+privatekey
+
+# Arquivos de configuracao com chaves reais
+*.conf.real
+*.conf.local
+
+# Arquivos temporarios
+*.tmp
+*.bak
